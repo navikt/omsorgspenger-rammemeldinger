@@ -13,7 +13,7 @@ val nettyVersion = "4.2.21.Final"
 val flywayVersion = "13.13.0"
 val hikariVersion = "7.1.0"
 val kotliqueryVersion = "1.9.1"
-val postgresVersion = "42.7.14"
+val postgresVersion = "42.7.15"
 
 // Test
 val testcontainersVersion = "1.21.4"
