@@ -17,7 +17,7 @@ val postgresVersion = "42.7.15"
 
 // Test
 val testcontainersVersion = "1.21.4"
-val mockkVersion = "1.14.12"
+val mockkVersion = "1.14.13"
 val schemaValidatorVersion = "3.0.9"
 val awaitilityVersion = "4.4.0"
 val assertjVersion = "3.27.7"
