@@ -7,10 +7,10 @@ val ulidVersion = "8.3.0"
 val ktorVersion = "3.6.2"
 val dusseldorfVersion = "8.0.8"
 val okhttpVersion = "5.5.1"
-val nettyVersion = "4.2.21.Final"
+val nettyVersion = "4.2.22.Final"
 
 // Database
-val flywayVersion = "13.13.0"
+val flywayVersion = "13.14.0"
 val hikariVersion = "7.1.0"
 val kotliqueryVersion = "1.9.1"
 val postgresVersion = "42.7.15"
